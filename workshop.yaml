@@ -1,11 +1,18 @@
-name: workshop-openrouter-opencode
+name: test-coding-environment
 base: ubuntu@24.04
 sdks:
   - name: opencode
     channel: latest/stable
   - name: uv
     channel: latest/stable
+    plugs:
+      shared:
+        interface: mount
+        workshop-target: /home/workshop/vector-db
 
 actions:
   opencode: |
     opencode "$@"
+  ingest: |
+    uv sync --project /home/workshop/vector-db/
+    uv run --project /home/workshop/vector-db /home/workshop/vector-db/mcp_vector_server.py --ingest /home/workshop/vector-db/source-repos/JUJUandCHARMS/ --type md rst

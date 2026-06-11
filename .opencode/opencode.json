@@ -21,5 +21,18 @@
         }
       }
     }
+  },
+  "mcp": {
+    "store-vector-db": {
+      "type": "local",
+      "command": [
+        "uv",
+        "--project",
+        "/home/workshop/vector-db",
+        "run",
+        "/home/workshop/vector-db/mcp_vector_server.py"
+      ],
+      "enabled": true
+    }
   }
 }
