@@ -12,7 +12,7 @@ sdks:
 
 actions:
   opencode: |
-    export OPENCODE_CONFIG=/project/.opencode/opencode.json
+    export OPENCODE_CONFIG_DIR=/project/.opencode
     opencode "$@"
   ingest: |
     uv sync --project /home/workshop/vector-db/
