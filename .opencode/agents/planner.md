@@ -1,7 +1,7 @@
 ---
 description: Takes requirements and high level direction of project and plans code changes.
 mode: subagent
-model: LiteLLM/Qwen3.6-35B-A3B-MTP
+model: litellm/Qwen3.6-27B
 temperature: 0.2
 permission:
   bash: deny

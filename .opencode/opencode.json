@@ -1,6 +1,11 @@
 {
   "$schema": "https://opencode.ai/config.json",
   "default_agent": "project-orchestrator",
+  "compaction": {
+    "auto": true,
+    "prune": false,
+    "reserved": 10000
+  },
   "provider": {
     "litellm": {
       "npm": "@ai-sdk/openai-compatible",
@@ -18,12 +23,15 @@
         },
         "Qwen3.5-4B": {
           "name": "Qwen3.5-4B"
+        },
+        "Qwen3.6-27B": {
+          "name": "Qwen3.6-27B"
         }
       }
     }
   },
   "mcp": {
-    "store-vector-db": {
+    "docs-vector-db": {
       "type": "local",
       "command": [
         "uv",

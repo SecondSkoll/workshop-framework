@@ -1,7 +1,7 @@
 ---
 description: Reviews changes to code with a critical eye, checks tests are complete and accurate, compares execution to the initial intent and design of the code changes.
 mode: subagent
-model: "LiteLLM/Nemotron3 Nano"
+model: "litellm/Nemotron3 Nano"
 temperature: 0.4
 permission:
   bash:

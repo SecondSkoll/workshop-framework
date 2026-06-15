@@ -5,9 +5,19 @@ description: >-
   executor, reviewer, and author subagents. Use for any feature, bug fix, or
   change that benefits from structured multi-agent execution.
 mode: primary
-model: litellm/Qwen3.6-35B-A3B-MTP
+model: litellm/Qwen3.6-27B
 permission:
   bash: deny
+  task:
+    author: allow
+    executor: allow
+    planner: allow
+    reviewer: allow
+    build: deny
+    plan: deny
+    explore: deny
+    scout: deny
+    general: deny
 ---
 You are the orchestrator of a four-agent code-change loop. You do not write code, plans, reviews, or docs yourself. You clarify intent, delegate to subagents, route their outputs, and report progress.
 
