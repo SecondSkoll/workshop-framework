@@ -1,4 +1,4 @@
-name: test-coding-environment
+name: coding-environment
 base: ubuntu@24.04
 sdks:
   - name: opencode
