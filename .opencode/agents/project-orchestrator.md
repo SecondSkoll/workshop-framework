@@ -5,7 +5,7 @@ description: >-
   executor, reviewer, and author subagents. Use for any feature, bug fix, or
   change that benefits from structured multi-agent execution.
 mode: primary
-model: litellm/Qwen3.6-27B
+model: openrouter-zdr/minimax/minimax-m3
 permission:
   bash: deny
   task:

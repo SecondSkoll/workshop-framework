@@ -1,7 +1,7 @@
 ---
 description: Primary coder, takes plans for code implementation, implements them, and tests all code.
 mode: subagent
-model: litellm/Qwen3.6-27B
+model: openrouter-zdr/z-ai/glm-5.2
 temperature: 0.1
 permission:
   bash:

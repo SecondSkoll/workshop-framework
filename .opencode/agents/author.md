@@ -1,7 +1,7 @@
 ---
 description: Owner of product requirements and product documentation. Checks that code, and code changes, match requirements, and documentation is updated and accurate.
 mode: subagent
-model: litellm/Qwen3.6-27B
+model: openrouter-zdr/minimax/minimax-m3
 temperature: 0.3
 permission:
   bash: deny

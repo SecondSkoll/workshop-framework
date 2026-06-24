@@ -1,7 +1,7 @@
 ---
 description: Takes requirements and high level direction of project and plans code changes.
 mode: subagent
-model: litellm/Qwen3.6-27B
+model: openrouter-zdr/minimax/minimax-m3
 temperature: 0.2
 permission:
   bash: deny
