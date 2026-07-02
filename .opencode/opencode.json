@@ -12,8 +12,8 @@
       "npm": "@ai-sdk/openai-compatible",
       "name": "LiteLLM",
       "options": {
-        "apiKey": "sk-st3kjt9j1zuL3CjC0jL2UA",
-        "baseURL": "http://192.168.2.244:4000/v1"
+        "apiKey": "sk-oYd66pjuSnQNwgkZHyqujg",
+        "baseURL": "http://litellm.home/litellm/v1"
       },
       "models": {
         "Qwen3.6-35B-A3B-MTP": {
@@ -34,6 +34,7 @@
       "npm": "@ai-sdk/openai-compatible",
       "name": "OpenRouter ZDR",
       "options": {
+        "apiKey": "{file:/project/workshop-framework/.key}",
         "baseURL": "https://openrouter.ai/api/v1"
       },
       "models": {
@@ -43,6 +44,11 @@
             "provider": {
               "zdr": true
             }
+          },
+          "cost": {
+            "input": 0.3,
+            "output": 1.2,
+            "cache_read": 0.06
           }
         },
         "z-ai/glm-5.2": {
@@ -51,6 +57,11 @@
             "provider": {
               "zdr": true
             }
+          },
+          "cost": {
+            "input": 0.94,
+            "output": 3,
+            "cache_read": 0.18
           }
         },
         "openai/gpt-oss-120b": {
@@ -59,6 +70,10 @@
             "provider": {
               "zdr": true
             }
+          },
+          "cost": {
+            "input": 0.03,
+            "output": 0.15
           }
         },
         "moonshotai/kimi-k2.6": {
@@ -67,6 +82,11 @@
             "provider": {
               "zdr": true
             }
+          },
+          "cost": {
+            "input": 0.55,
+            "output": 3.2,
+            "cache_read": 0.11
           }
         },
         "anthropic/claude-sonnet-4.6": {
@@ -75,6 +95,11 @@
             "provider": {
               "zdr": true
             }
+          },
+          "cost": {
+            "input": 3,
+            "output": 15,
+            "cache_read": 0.3
           }
         },
         "anthropic/claude-opus-4.8": {
@@ -83,6 +108,24 @@
             "provider": {
               "zdr": true
             }
+          },
+          "cost": {
+            "input": 5,
+            "output": 25,
+            "cache_read": 0.5
+          }
+        },
+        "openai/gpt-5.5": {
+          "name": "GPT 5.5",
+          "options": {
+            "provider": {
+              "zdr": true
+            }
+          },
+          "cost": {
+            "input": 5,
+            "output": 30,
+            "cache_read": 0.5
           }
         }
       }
@@ -94,9 +137,9 @@
       "command": [
       "uv",
       "--project",
-      "/home/workshop/vector-db",
+      "/project/workshop-framework/vectordb-doc-ingester/",
       "run",
-      "/home/workshop/vector-db/mcp_vector_server.py"
+      "/project/workshop-framework/vectordb-doc-ingester/mcp_vector_server.py"
     ],
     "enabled": true
     }

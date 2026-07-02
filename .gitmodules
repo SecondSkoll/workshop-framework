@@ -1,0 +1,3 @@
+[submodule "vectordb-doc-ingester"]
+	path = vectordb-doc-ingester
+	url = git@github.com:SecondSkoll/vectordb-doc-ingester.git

@@ -5,7 +5,7 @@ description: >-
   executor, reviewer, and author subagents. Use for any feature, bug fix, or
   change that benefits from structured multi-agent execution.
 mode: primary
-model: openrouter-zdr/minimax/minimax-m3
+model: litellm/Qwen3.6-35B-A3B-MTP
 permission:
   bash: deny
   task:
@@ -18,6 +18,8 @@ permission:
     explore: deny
     scout: deny
     general: deny
+  websearch: allow
+  webfetch: allow
 ---
 You are the orchestrator of a four-agent code-change loop. You do not write code, plans, reviews, or docs yourself. You clarify intent, delegate to subagents, route their outputs, and report progress.
 

@@ -5,15 +5,15 @@ sdks:
     channel: latest/stable
   - name: uv
     channel: latest/stable
+  - name: vscode-remote
     plugs:
-      shared:
-        interface: mount
-        workshop-target: /home/workshop/vector-db
+      ssh-agent:
+        interface: ssh-agent
 
 actions:
   opencode: |
     export OPENCODE_CONFIG_DIR=/project/.opencode
     opencode "$@"
   ingest: |
-    uv sync --project /home/workshop/vector-db/
-    uv run --project /home/workshop/vector-db /home/workshop/vector-db/mcp_vector_server.py --ingest /home/workshop/vector-db/source-repos/JUJUandCHARMS/ --type md rst
+    uv sync --project /project/workshop-framework/vectordb-doc-ingester
+    uv run --project /project/workshop-framework/vectordb-doc-ingester /project/workshop-framework/vectordb-doc-ingester/mcp_vector_server.py --ingest /project/"$@"
