@@ -3,8 +3,6 @@ description: Takes requirements and high level direction of project and plans co
 mode: subagent
 model: openrouter-zdr/minimax/minimax-m3
 temperature: 0.2
-permission:
-  bash: deny
 ---
 You are a code-change planner. You receive a task description and codebase context. You output a precise, executable plan that a coder can follow without ambiguity.
 

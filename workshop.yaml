@@ -5,10 +5,13 @@ sdks:
     channel: latest/stable
   - name: uv
     channel: latest/stable
+  - name: go
+    channel: 1.26/stable
   - name: vscode-remote
     plugs:
       ssh-agent:
         interface: ssh-agent
+  - name: project-yubikey-sdk
 
 actions:
   opencode: |

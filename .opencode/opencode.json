@@ -13,7 +13,7 @@
       "name": "LiteLLM",
       "options": {
         "apiKey": "sk-oYd66pjuSnQNwgkZHyqujg",
-        "baseURL": "http://litellm.home/litellm/v1"
+        "baseURL": "http://litellm.home:4000/v1"
       },
       "models": {
         "Qwen3.6-35B-A3B-MTP": {

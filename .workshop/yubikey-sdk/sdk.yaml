@@ -1,0 +1,7 @@
+name: yubikey-sdk
+plugs:
+  yubikey:
+    interface: custom-device
+    subsystem: hidraw
+    vendorid: "1050"
+    productid: "0407"
