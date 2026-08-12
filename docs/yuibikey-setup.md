@@ -4,6 +4,8 @@ This will allow your agents to run wild and free \- as you will be prompted for 
 
 NOTE: **Seems to have issues working after a restart.**
 
+ADDITIONAL NOTE: This was developed using a Yubikey 5 nano and may need modification for other models.
+
 # Set up a PIN on your Yubikey
 
 Setting up Yubikey authentication for passkeys requires your key to be configured with a PIN (and potentially a fingerprint, depending on the key). Download the [Yubikey Authenticator](https://www.yubico.com/products/yubico-authenticator/#h-download-yubico-authenticator), extract the software and run it with your Yubikey plugged in. Select your key and go to **Passkeys** to set a PIN for your key.
