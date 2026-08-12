@@ -20,3 +20,6 @@ actions:
   ingest: |
     uv sync --project /project/workshop-framework/vectordb-doc-ingester
     uv run --project /project/workshop-framework/vectordb-doc-ingester /project/workshop-framework/vectordb-doc-ingester/mcp_vector_server.py --ingest /project/"$@"
+  setup: |
+    git config --global user.email "michael.park@canonical.com"
+    git config --global user.name "Michael Park"

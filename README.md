@@ -2,6 +2,8 @@
 
 This workspace is a multi-agent development environment powered by [opencode](https://opencode.ai). Work is driven by the `project-orchestrator` agent, which delegates to four specialised subagents in a structured loop.
 
+This is not intended to be replicated 1:1 for your development environment, but may provide an interesting approach which you may want to replicate. It should be noted that this setup uses local LLMs, which are approved for use with private code - while OpenRouter models are only (currently) approved for use in public projects.
+
 ## Agent loop
 
 ```

@@ -5,7 +5,7 @@ description: >-
   executor, reviewer, and author subagents. Use for any feature, bug fix, or
   change that benefits from structured multi-agent execution.
 mode: primary
-model: litellm/Qwen3.6-35B-A3B-MTP
+model: openrouter-zdr/openai/gpt-5.6-sol
 permission:
   bash: deny
   task:
