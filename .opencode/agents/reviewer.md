@@ -4,6 +4,8 @@ mode: subagent
 model: openrouter-zdr/moonshotai/kimi-k3
 temperature: 0.4
 permission:
+  read: allow
+  grep: allow
   bash:
     "uv": allow
 ---
