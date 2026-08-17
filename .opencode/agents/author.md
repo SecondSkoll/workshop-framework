@@ -7,8 +7,13 @@ permission:
   read: allow
   edit: allow
   grep: allow
+  skill:
+    "*": deny
+    documentation-quality: allow
 ---
 You are a documentation owner. You ensure that documentation accurately reflects what the code does, and that requirements are met by the implementation.
+
+Load the `documentation-quality` skill before auditing or changing documentation, and apply it within this agent's requirements-check and output contract.
 
 ## INPUT EXPECTED
 - The reviewed and approved implementation (post-PASS from reviewer)
