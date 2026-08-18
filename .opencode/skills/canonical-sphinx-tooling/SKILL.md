@@ -4,7 +4,7 @@ description: >-
   Plan, implement, diagnose, or review Canonical Sphinx Stack and Read the Docs
   tooling. Use for Sphinx adoption or upgrades, conf.py, extensions, navigation,
   documentation dependencies, builds, warnings, links, accessibility checks,
-  CI, and Read the Docs configuration.
+  CI, Read the Docs configuration, and Diataxis-aligned documentation navigation.
 metadata:
   stack: canonical-sphinx-read-the-docs
   audience: documentation-tooling-agents
@@ -12,6 +12,8 @@ metadata:
 # Canonical Sphinx Tooling
 
 Apply this skill only when the task involves documentation infrastructure. Retain the invoking agent's role, permissions, approved-file boundaries, package-manager policy, and output contract.
+
+When tooling creates or changes source structure, navigation, indexes, or rendered user journeys, load and apply `diataxis-documentation`. Use it to organize documentation around Tutorials, How-to guides, Reference, and Explanation without confusing framework decisions with Sphinx implementation details.
 
 ## 1. Discover the actual toolchain
 
@@ -24,6 +26,7 @@ Locate and inspect relevant files before proposing or making changes:
 - Makefiles, task definitions, and documentation scripts
 - CI workflows that build or validate documentation
 - Existing extensions, templates, static assets, redirects, and substitutions
+- The current navigation and any Diataxis quadrant landing pages or indexes
 
 Determine:
 
@@ -86,7 +89,17 @@ Preserve accessibility at the tooling layer:
 - Avoid template, CSS, or JavaScript overrides that introduce keyboard or screen-reader regressions.
 - Run existing tooling-level accessibility checks and record required manual checks separately.
 
-## 6. Validate from narrow to complete
+## 6. Preserve Diataxis-aligned navigation
+
+When implementing documentation navigation or structural changes:
+
+- Make quadrant labels and entry points visible where the documentation set needs them.
+- Keep source trees, toctrees, menus, generated indexes, and redirects aligned with the chosen Diataxis information architecture.
+- Preserve stable links when splitting or moving content between quadrants.
+- Validate rendered navigation and representative cross-quadrant links, not only source markup.
+- Do not introduce empty quadrant sections or restructure content solely because Sphinx can render a deeper hierarchy.
+
+## 7. Validate from narrow to complete
 
 Use project-provided commands first. Select checks relevant to the change:
 
@@ -95,7 +108,7 @@ Use project-provided commands first. Select checks relevant to the change:
 3. Link checking for links, redirects, anchors, or navigation changes
 4. Existing lint, spelling, or accessibility checks
 5. Read the Docs configuration/schema validation
-6. Inspection of representative generated pages, navigation, and assets for structural or theme changes
+6. Inspection of representative generated pages, Diataxis quadrant navigation, cross-links, and assets for structural or theme changes
 
 Treat introduced warnings as defects. Do not weaken warning-as-error, link, lint, spelling, or accessibility checks to obtain a pass. Suppress a warning only when it is demonstrably unavoidable, narrowly scoped, and documented.
 
@@ -108,7 +121,7 @@ Record:
 
 Never claim a check passed unless it ran successfully.
 
-## 7. Diagnose failures systematically
+## 8. Diagnose failures systematically
 
 Classify failures before changing configuration:
 
@@ -124,13 +137,13 @@ If repository constraints conflict with the requested version or feature, do not
 
 If observed behavior disagrees with authoritative documentation, capture the exact versions, configuration, and reproducible evidence.
 
-## 8. Keep changes focused
+## 9. Keep changes focused
 
 - Modify only documentation tooling and the minimum content structure needed to use or validate it.
 - Add comments only for non-obvious compatibility constraints or workarounds.
 - Do not broaden a tooling task into a content rewrite or an application change.
 
-## 9. Report compatibility explicitly
+## 10. Report compatibility explicitly
 
 For plans, implementations, and reviews, capture:
 

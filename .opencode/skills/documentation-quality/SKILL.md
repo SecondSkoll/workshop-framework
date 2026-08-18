@@ -1,17 +1,19 @@
 ---
 name: documentation-quality
 description: >-
-  Assess, plan, write, or review technical documentation using shared standards
-  for factual accuracy, audience journeys, completeness, accessibility,
-  evidence, validation, and minimal changes. Use for substantive documentation
-  work; not for documentation-tool configuration alone.
+  Assess, plan, write, or review technical documentation using Diataxis
+  (diataxis.fr) and shared standards for factual accuracy, audience journeys,
+  accessibility, evidence, validation, and minimal changes. Use for substantive
+  documentation work; not for documentation-tool configuration alone.
 metadata:
   audience: technical-documentation-agents
-  workflow: assess-plan-write-review
+  workflow: diataxis-assess-plan-write-review
 ---
 # Documentation Quality
 
 Apply this skill to substantive documentation assessment, planning, writing, and review. Retain the invoking agent's role, file boundaries, output format, and verdict rules.
+
+Load and apply `diataxis-documentation` with this skill. Diataxis determines each topic's reader need, page form, and documentation information architecture; the remaining sections set the evidence, accuracy, accessibility, and validation standards that every quadrant must meet.
 
 ## 1. Establish scope and audience
 
@@ -48,7 +50,18 @@ Distinguish:
 - **Inferred**: reasoned but not directly verified.
 - **Unverified**: could not be checked; state why.
 
-## 3. Evaluate the documentation
+## 3. Evaluate Diataxis content and information architecture
+
+For every in-scope documentation set, identify the primary reader need and intended Diataxis quadrant for each substantial page or section: **Tutorials**, **How-to guides**, **Reference**, or **Explanation**.
+
+Evaluate both levels:
+
+- **Topic level:** content is purpose-pure for its assigned quadrant, with only the task, facts, rationale, and guidance appropriate to that reader need.
+- **Information-architecture level:** landing pages, navigation, labels, indexes, and cross-links let readers find the relevant quadrant and move intentionally between related content.
+
+Record mixed-purpose pages, misplaced content, missing reader journeys, ambiguous labels, unnecessary duplication, and cross-quadrant dead ends as evidence-based findings. Do not require every quadrant when the project scope does not warrant it; identify the unmet reader need instead.
+
+## 4. Evaluate documentation quality
 
 ### Accuracy
 
@@ -87,16 +100,17 @@ Prefer semantic structure and text-first explanations:
 
 Do not claim accessibility compliance from informal inspection alone. Record automated and manual checks separately.
 
-## 4. Make minimal, grounded changes
+## 5. Make minimal, grounded changes
 
 - Preserve accurate content, useful examples, established voice, and working navigation.
 - Change only what is inaccurate, missing, unsafe, inaccessible, or required by the task.
 - Avoid broad rewrites, framework migrations, or stylistic churn without an evidence-based need.
 - Keep terminology, commands, paths, and configuration names consistent across affected documents.
+- For created, split, moved, or substantially rewritten content, state its Diataxis quadrant and intended navigation location. Preserve inbound links or plan redirects where relevant.
 - Never invent features, outputs, support guarantees, prerequisites, or validation results.
 - Never include real credentials, tokens, private URLs, or sensitive data in examples.
 
-## 5. Select validation by change type
+## 6. Select validation by change type
 
 | Change | Minimum useful validation |
 |--------|---------------------------|
@@ -108,10 +122,11 @@ Do not claim accessibility compliance from informal inspection alone. Record aut
 | Code examples | Run or compile where practical; otherwise perform static consistency checks |
 | Images or UI instructions | Check alternatives and ensure instructions do not depend only on visual cues |
 | Generated documentation content | Inspect representative rendered content; use a tooling skill for builds and warning handling |
+| Diataxis content or navigation | Confirm the assigned quadrant matches reader need; inspect visible quadrant labels, navigation, and cross-quadrant links |
 
 Use project-provided checks first. Do not run destructive, publishing, deployment, costly, or credential-requiring operations merely to validate documentation. State constraints precisely.
 
-## 6. Record evidence efficiently
+## 7. Record evidence efficiently
 
 For every consequential defect, record:
 
@@ -122,7 +137,7 @@ For every consequential defect, record:
 
 Consolidate repeated symptoms under one root-cause finding. Do not report personal style preferences as defects.
 
-## 7. Prioritize findings
+## 8. Prioritize findings
 
 - **Critical**: unsafe guidance, data loss, credential exposure, or a primary workflow unusable for most users.
 - **High**: materially false or missing guidance blocks a primary journey.
@@ -131,7 +146,7 @@ Consolidate repeated symptoms under one root-cause finding. Do not report person
 
 Prioritize by user impact, frequency, risk, and effort. Recommendations must name the file and section-level action plus an observable acceptance check.
 
-## 8. Avoid these anti-patterns
+## 9. Avoid these anti-patterns
 
 - Restating documents instead of assessing or improving them
 - Claiming a workflow works because its command looks plausible
@@ -140,4 +155,6 @@ Prioritize by user impact, frequency, risk, and effort. Recommendations must nam
 - Adding examples that are not validated or version-aligned
 - Hiding uncertainty or baseline failures
 - Duplicating a finding across quality, completeness, and accessibility sections
+- Mixing tutorial, how-to, reference, and explanation purposes without a deliberate split or clear boundary
+- Treating documentation navigation as separate from documentation quality
 - Expanding scope to application changes or tooling migrations without explicit approval
