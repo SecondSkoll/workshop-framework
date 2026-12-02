@@ -16,6 +16,7 @@ sdks:
 actions:
   opencode: |
     export OPENCODE_CONFIG_DIR=/project/.opencode
+    export HINDSIGHT_BANK_ID="$@"
     opencode "$@"
   ingest: |
     uv sync --project /project/workshop-framework/vectordb-doc-ingester
@@ -23,3 +24,5 @@ actions:
   setup: |
     git config --global user.email "michael.park@canonical.com"
     git config --global user.name "Michael Park"
+    sudo apt install -y npm
+    npx @vectorize-io/hindsight-coding-agents install opencode --server self-hosted --api-url http://litellm.home:8888

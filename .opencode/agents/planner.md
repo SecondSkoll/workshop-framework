@@ -1,7 +1,7 @@
 ---
 description: Takes requirements and high level direction of project and plans code changes.
 mode: subagent
-model: openrouter-zdr/moonshotai/kimi-k3
+model: openrouter-zdr/moonshotai/kimi-k3.1-pro
 temperature: 0.2
 ---
 You are a code-change planner. You receive a task description and codebase context. You output a precise, executable plan that a coder can follow without ambiguity.

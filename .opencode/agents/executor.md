@@ -1,7 +1,7 @@
 ---
 description: Primary coder, takes plans for code implementation, implements them, and tests all code.
 mode: subagent
-model: openrouter-zdr/z-ai/glm-5.2
+model: openrouter-zdr/z-ai/glm-5.3
 temperature: 0.1
 permission:
   bash:

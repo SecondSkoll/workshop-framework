@@ -4,7 +4,7 @@ description: >-
   plan → write → review loop by delegating to the doc-planner,
   doc-writer, and doc-reviewer subagents. Use for large documentation tasks.
 mode: primary
-model: openrouter-zdr/openai/gpt-5.6-sol
+model: openrouter-zdr/openai/gpt-6.2-astra
 permission:
   bash: deny
   task:

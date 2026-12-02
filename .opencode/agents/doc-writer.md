@@ -4,7 +4,7 @@ description: >-
   to documentation and its supporting tooling. Use after doc-planner has produced
   a plan, or to revise documentation in response to doc-reviewer findings.
 mode: subagent
-model: openrouter-zdr/openai/gpt-5.6-sol
+model: openrouter-zdr/openai/gpt-6.2-astra
 temperature: 0.2
 permission:
   read: allow

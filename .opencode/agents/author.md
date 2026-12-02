@@ -1,7 +1,7 @@
 ---
 description: Owner of product requirements and product documentation. Checks that code, and code changes, match requirements, and documentation is updated and accurate.
 mode: subagent
-model: openrouter-zdr/openai/gpt-5.6-sol
+model: openrouter-zdr/openai/gpt-6.2-astra
 temperature: 0.3
 permission:
   read: allow

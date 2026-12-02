@@ -1,7 +1,7 @@
 ---
 description: Reviews changes to code with a critical eye, checks tests are complete and accurate, compares execution to the initial intent and design of the code changes.
 mode: subagent
-model: openrouter-zdr/moonshotai/kimi-k3
+model: openrouter-zdr/moonshotai/kimi-k3.1-pro
 temperature: 0.4
 permission:
   read: allow

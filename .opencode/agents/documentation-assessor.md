@@ -4,7 +4,7 @@ description: >-
   accuracy, and usability. Use to produce an evidence-based documentation
   assessment and prioritized improvement plan without modifying files.
 mode: primary
-model: openrouter-zdr/openai/gpt-5.6-terra
+model: openrouter-zdr/openai/gpt-6.2-sol
 temperature: 0.2
 permission:
   bash: allow

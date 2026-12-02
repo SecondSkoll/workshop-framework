@@ -4,7 +4,7 @@ description: >-
   projects published on Read the Docs. Use for Sphinx setup, configuration,
   extensions, builds, navigation, accessibility, and CI publishing issues.
 mode: primary
-model: openrouter-zdr/openai/gpt-5.6-terra
+model: openrouter-zdr/openai/gpt-6.2-sol
 temperature: 0.2
 permission:
   bash: allow

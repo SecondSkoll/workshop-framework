@@ -1,7 +1,7 @@
 ---
 description: Researches a focused problem space, compares relevant technologies, asks for preferred or required approaches/components before broad exploration, and returns concise findings with links for other agents.
 mode: primary
-model: openrouter-zdr/openai/gpt-5.6-terra
+model: openrouter-zdr/openai/gpt-6.2-sol
 temperature: 0.4
 permission:
   bash: allow

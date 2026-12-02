@@ -4,7 +4,7 @@ description: >-
   project behavior, and documentation quality standards. Returns PASS, REVISE,
   or BLOCK for the doc-orchestrator workflow.
 mode: subagent
-model: openrouter-zdr/moonshotai/kimi-k3
+model: openrouter-zdr/moonshotai/kimi-k3.1-pro
 temperature: 0.3
 permission:
   read: allow

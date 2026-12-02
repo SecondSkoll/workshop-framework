@@ -4,7 +4,7 @@ description: >-
   returns a precise, structured plan. Use when planning substantial documentation
   updates, reorganizations, migrations, or documentation-tooling changes.
 mode: subagent
-model: openrouter-zdr/moonshotai/kimi-k3
+model: openrouter-zdr/moonshotai/kimi-k3.1-pro
 temperature: 0.2
 permission:
   read: allow
