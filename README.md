@@ -4,6 +4,14 @@ This workspace is a multi-agent development environment powered by [opencode](ht
 
 This is not intended to be replicated 1:1 for your development environment, but may provide an interesting approach which you may want to replicate. It should be noted that this setup uses local LLMs, which are approved for use with private code - while OpenRouter models are only (currently) approved for use in public projects.
 
+## Features
+
+* Yubikey required for SSH access from inside the workshop
+* Hindsight integration
+* Intergration with local LLM services (litellm proxy)
+* Local RAG
+* Manual ZDR restriction for OpenCode
+
 ## Agent loop
 
 ```
